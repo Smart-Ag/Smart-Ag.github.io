@@ -338,6 +338,11 @@ ninja.data = [{
           description: "实验室全体成员参与",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Presentions_2026.09.30/";
+            },},{id: "projects-人工智能在农业领域的跨学科研究进展",
+          title: '人工智能在农业领域的跨学科研究进展',
+          description: "澳大利亚新英格兰大学Raymond CHIONG教授",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/Conferences_2026-10-15/";
             },},{id: "projects-实验室组会",
           title: '实验室组会',
           description: "实验室全体成员参与",
