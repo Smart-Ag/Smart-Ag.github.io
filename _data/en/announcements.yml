@@ -2,6 +2,11 @@
 # English version of Lab News. Mirrors _data/announcements.yml (newest first).
 # zh_title: exact title of the Chinese counterpart — key used by check_bilingual.py.
 
+- zh_title: "2026年10月15日，团队邀请澳大利亚新英格兰大学Raymond CHIONG教授作“Interdisciplinary AI Applications in Agriculture”学术报告。"
+  title: 'On 15 October 2026, the team invited Prof. Raymond CHIONG from the University of New England, Australia, to give a talk titled "Interdisciplinary AI Applications in Agriculture".'
+  link: https://cmee.nwafu.edu.cn/xwzx/xydt/e1b862745ebb42e0be0fd39b3ad15244.htm
+
+
 - zh_title: "2026年11月，祝贺团队龚其林、戎军科带队获“滨智杯”第八届中国研究生机器人创新设计大赛全国三等奖。"
   title: 'In November 2026, congratulations to GONG Qilin and RONG Junke, who led their teams to a National Third Prize in the 8th China Graduate Robot Innovation Design Competition ("Binzhi Cup").'
 - zh_title: "农业农村部规划设计研究院二级研究员、中国农业工程学会执行秘书长、农业工程学报总编王应宽博士一行莅临杨凌国际猕猴桃创新创业园指导团队研究。"
